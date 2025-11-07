@@ -1,0 +1,156 @@
+/* Popup chi tiết log */
+.overview__popup-bg {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(0,0,0,0.15);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.overview__popup {
+  background: #fff;
+  border-radius: 12px;
+  padding: 32px;
+  min-width: 340px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+.overview__popup-title {
+  font-weight: 700;
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+.overview__popup-row {
+  margin-bottom: 10px;
+}
+.overview__popup-actions {
+  margin-top: 18px;
+}
+.overview__popup-btn {
+  padding: 6px 18px;
+  border-radius: 6px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+.overview{
+    padding: 24px;
+}
+.overview__title{
+    margin-top: 0;
+}
+.overview__cards {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+.overview__card {
+  border-radius: 16px;
+  padding: 24px;
+  min-width: 180px;
+  background: #f5f5f5;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.overview__card--user { background: #d7eeff; }
+.overview__card--in { background: #fffcd9; }
+.overview__card--out { background: #ffe0dd; }
+.overview__card--server { background: #e1ffe4; }
+.overview__card--device { background: #ede7f6; }
+.overview__card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.overview__card-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+}
+.overview__card-status {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+}
+
+.overview__log-detail {
+  margin-top: 24px;
+}
+.overview__log-title {
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+.overview__log-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+.overview__log-table th, .overview__log-table td {
+  border: none;
+  padding: 10px 16px;
+  text-align: left;
+  font-size: 15px;
+}
+.overview__log-table th {
+  background: #a8d3ff;
+  color: #000000;
+  font-weight: 700;
+  font-size: 16px;
+  border-bottom: 2px solid #1565c0;
+}
+.overview__log-table tr {
+  transition: background 0.2s;
+}
+.overview__log-table tr:hover {
+  background: #e3f2fd;
+}
+.overview__log-table td {
+  vertical-align: middle;
+  border-bottom: 1px solid #eee;
+}
+.overview__log-table tr:last-child td {
+  border-bottom: none;
+}
+.overview__log-table th:first-child {
+  border-top-left-radius: 12px;
+}
+.overview__log-table th:last-child {
+  border-top-right-radius: 12px;
+}
+.overview__log-btn {
+  padding: 6px 18px;
+  border-radius: 6px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(25, 118, 210, 0.12);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.overview__log-btn:hover {
+  background: #1565c0;
+  box-shadow: 0 4px 12px rgba(25, 118, 210, 0.18);
+}
+/* Badge trạng thái */
+.overview__log-status {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background: #43a047;
+  box-shadow: 0 1px 4px rgba(67,160,71,0.10);
+}
+.overview__log-status--rejected {
+  background: #e53935;
+}

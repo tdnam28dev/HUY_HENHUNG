@@ -1297,3 +1297,35 @@ void door() {
     }
   }
 }
+
+// ------------------Sơ đồ mạch:-------------------- //
+
+// MFRC522      ESP32
+// SDA   ----   D5
+// SCK   ----   D18
+// MOSI  ----   D23
+// MISO  ----   D19
+// RST   ----   D0
+
+// LCD I2C      ESP32
+// SDA   ----   D21
+// SCL   ----   D22
+
+// Keypad       ESP32
+// Row_pin ---- D13, D12, D14, D27
+// Col_pin ---- D26, D25, D33, D32
+
+// Servo        ESP32
+// Signal ----  D15
+
+// Buzzer       ESP32
+// Signal ----  D4
+
+// LED_ONL      ESP32
+// Signal ----  D2
+
+// LED_OFF      ESP32
+// Signal ----  D16
+
+// BUTTON_PIN   ESP32
+// Signal ----  D17
